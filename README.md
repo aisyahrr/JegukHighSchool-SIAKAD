@@ -1,4 +1,4 @@
-# 🎓 SIAKAD-App (Sistem Informasi Akademik)
+# 🎓 JEGUK HIGH SCHOOL - SIAKAD (Sistem Informasi Akademik)
 
 **Sistem Informasi Akademik berbasis web modern untuk mendukung Kurikulum Merdeka.**
 
