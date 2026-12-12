@@ -88,7 +88,7 @@ export default function ForgotPasswordPage() {
                 {/* Top Bar: Brand + Step Indicator */}
                 <div className="mb-6 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
-                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#e8ecf2] p-2 shadow-[5px_5px_10px_#c8cfd8,-5px_-5px_10px_#ffffff]">
+                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#e8ecf2] shadow-[5px_5px_10px_#c8cfd8,-5px_-5px_10px_#ffffff]">
                             <img
                                 src={logo}
                                 alt="Icon"
@@ -188,9 +188,9 @@ export default function ForgotPasswordPage() {
                         </p>
 
                         {pageProps.demo_otp && (
-                            <div className="mb-5 rounded-2xl bg-[#e8ecf2] p-3 text-center text-xs font-semibold text-amber-700 shadow-[inset_3px_3px_6px_#c8cfd8,inset_-3px_-3px_6px_#ffffff]">
-                                Demo Local OTP:{" "}
-                                <b className="font-extrabold tracking-wider">
+                            <div className="mb-5 rounded-2xl bg-[#e8ecf2] p-3.5 text-center text-xs font-semibold text-blue-800 shadow-[inset_3px_3px_6px_#c8cfd8,inset_-3px_-3px_6px_#ffffff]">
+                                Kode OTP (Demo Mode):{" "}
+                                <b className="font-black text-sm tracking-widest text-[#2563eb]">
                                     {pageProps.demo_otp}
                                 </b>
                             </div>

@@ -22,7 +22,7 @@ export default function LoginPage() {
             <div className="w-full max-w-[440px] rounded-[34px] bg-[#e8ecf2] p-7 sm:p-9 shadow-[14px_14px_28px_#c8cfd8,-14px_-14px_28px_#ffffff]">
                 {/* Brand Header */}
                 <div className="mb-7 flex items-center gap-3.5">
-                    <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-[#e8ecf2] p-2.5 shadow-[6px_6px_12px_#c8cfd8,-6px_-6px_12px_#ffffff]">
+                    <div className="flex h-13 w-13 shrink-0 items-center justify-center rounded-2xl bg-[#e8ecf2] shadow-[6px_6px_12px_#c8cfd8,-6px_-6px_12px_#ffffff]">
                         <img
                             src={logo}
                             alt="Icon"

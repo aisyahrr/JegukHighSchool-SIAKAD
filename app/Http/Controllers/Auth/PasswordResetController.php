@@ -43,10 +43,10 @@ class PasswordResetController extends Controller
         }
 
         return back()->with([
-            'status' => 'Kode OTP telah dikirim ke email Anda.',
+            'status' => 'Kode OTP berhasil dibuat.',
             'email' => $request->email,
             'step' => 2,
-            'demo_otp' => config('app.env') === 'local' ? $otp : null
+            'demo_otp' => $otp,
         ]);
     }
 
