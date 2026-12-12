@@ -60,7 +60,7 @@ export default function PengumumanOrangTuaPage({ dbAnnouncements = [] }: Pengumu
 
   return (
     <section className="space-y-6">
-      <Head title="Warta & Pengumuman Orang Tua | SMK Jeguk Korea" />
+      <Head title="Warta & Pengumuman Orang Tua | SMA Jeguk Korea" />
       <div>
         <span className="block text-[11px] font-bold uppercase tracking-wider text-[#475569]">
           Portal Informasi Orang Tua

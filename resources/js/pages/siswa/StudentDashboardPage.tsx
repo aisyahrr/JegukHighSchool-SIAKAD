@@ -149,7 +149,7 @@ export default function StudentDashboardPage({
 
     return (
         <div className="space-y-8 pb-12">
-            <Head title="Dashboard Siswa | SMK Jeguk Korea" />
+            <Head title="Dashboard Siswa | SMA Jeguk Korea" />
             {/* HEADER */}
             <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
                 <div>

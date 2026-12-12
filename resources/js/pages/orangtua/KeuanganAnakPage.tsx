@@ -36,7 +36,7 @@ export default function KeuanganAnakPage({ payments = [], summary }: PageProps) 
 
   return (
     <div className="space-y-6">
-      <Head title="Keuangan & SPP Anak | SMK Jeguk Korea" />
+      <Head title="Keuangan & SPP Anak | SMA Jeguk Korea" />
       <div>
         <span className="block text-[11px] font-bold uppercase tracking-wider text-[#475569]">
           Administrasi & Pembayaran

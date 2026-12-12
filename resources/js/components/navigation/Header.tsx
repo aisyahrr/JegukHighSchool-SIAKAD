@@ -65,7 +65,7 @@ export function Header({ onOpenSidebar }: HeaderProps) {
             id: 1,
             title: "Ujian Semester Berbasis K-Tech",
             time: "2 jam lalu",
-            desc: "Jadwal Ujian Semester Ganjil SMK Jeguk Korea telah resmi dirilis.",
+            desc: "Jadwal Ujian Semester Ganjil SMA Jeguk Korea telah resmi dirilis.",
         },
         {
             id: 2,

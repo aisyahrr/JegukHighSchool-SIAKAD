@@ -51,7 +51,7 @@ export default function DashboardAdminPage({
 
   return (
     <section className="space-y-6">
-      <Head title="Dashboard Admin | SMK Jeguk Korea" />
+      <Head title="Dashboard Admin | SMA Jeguk Korea" />
       {/* HEADER SECTION */}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>

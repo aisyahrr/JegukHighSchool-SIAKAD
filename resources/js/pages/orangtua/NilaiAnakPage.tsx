@@ -67,7 +67,7 @@ export default function NilaiAnakPage({
 
   return (
     <section className="space-y-6">
-      <Head title="Nilai & Rapor Anak | SMK Jeguk Korea" />
+      <Head title="Nilai & Rapor Anak | SMA Jeguk Korea" />
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <span className="block text-[11px] font-bold uppercase tracking-wider text-[#475569]">
@@ -191,7 +191,7 @@ export default function NilaiAnakPage({
             </div>
             <div className="mt-4 flex-1 overflow-y-auto bg-[#e8ecf2] p-6 rounded-2xl border border-[#d5dce6] text-xs">
               <div className="border-b-2 border-[#c8cfd8] pb-3 text-center">
-                <h2 className="text-sm font-bold uppercase text-[#0f172a]">SMK JEGUK KOREA</h2>
+                <h2 className="text-sm font-bold uppercase text-[#0f172a]">SMA JEGUK KOREA</h2>
                 <p className="text-[10px] text-[#64748b]">
                   Laporan Capaian Pembelajaran Siswa Semester {semester} {academicYear}
                 </p>

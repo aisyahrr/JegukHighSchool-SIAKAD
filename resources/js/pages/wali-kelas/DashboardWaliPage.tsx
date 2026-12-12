@@ -124,7 +124,7 @@ export default function DashboardWaliPage() {
 
     return (
         <section className="space-y-6">
-            <Head title="Dashboard Wali Kelas | SMK Jeguk Korea" />
+            <Head title="Dashboard Wali Kelas | SMA Jeguk Korea" />
             {/* HEADER */}
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>

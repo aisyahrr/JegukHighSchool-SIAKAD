@@ -32,9 +32,12 @@
     </style>
 
     <link rel="icon" href="/icon.png" type="image/png">
-    <link rel="icon" href="/icon.png" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Jeguk High School">
+    <meta property="og:description" content="Sistem Informasi Akademik Jeguk High School">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url('/') }}">
+    <meta property="og:image" content="{{ asset('og-image.png') }}">
     @fonts
 
     @viteReactRefresh

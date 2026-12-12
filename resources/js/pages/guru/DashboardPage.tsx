@@ -105,7 +105,7 @@ export default function DashboardPage({
 
     return (
         <section className="space-y-6">
-            <Head title="Dashboard Guru | SMK Jeguk Korea" />
+            <Head title="Dashboard Guru | SMA Jeguk Korea" />
             <Header
                 title="Ruang Kerja Pembelajaran"
                 description="Kelola pembelajaran, evaluasi, dan perkembangan siswa pada mata pelajaran yang diampu."

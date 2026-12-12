@@ -242,7 +242,7 @@ export default function Welcome() {
                                     className="reveal mt-6 max-w-xl text-base leading-8 text-[#64748B] sm:text-lg"
                                     style={{ animationDelay: "160ms" }}
                                 >
-                                    SMK Berstandar Korea dengan 3 kejuruan unggulan:
+                                    SMA Berstandar Korea dengan 3 kejuruan unggulan:
                                     <br />
                                     K-Tech & Robotics • K-Content • K-Culinary
                                 </p>
@@ -342,11 +342,11 @@ export default function Welcome() {
                             </p>
 
                             <h2 className="mt-4 text-4xl font-bold leading-tight text-[#0f172a] md:text-5xl">
-                                SMK Unggulan <br />Standar Industri Korea.
+                                 SMA Unggulan <br />Standar Industri Korea.
                             </h2>
 
                             <p className="mt-6 leading-8 text-[#64748B]">
-                                SMK Jeguk Korea (제국고등학교) adalah sekolah kejuruan terdepan yang memadukan kurikulum nasional dengan standar kompetensi industri Korea Selatan, mencetak tenaga ahli yang siap kerja di tingkat global.
+                                 SMA Jeguk Korea (제국고등학교) adalah sekolah menengah terdepan yang memadukan kurikulum nasional dengan standar kompetensi industri Korea Selatan, mencetak tenaga ahli yang siap kerja di tingkat global.
                             </p>
 
                             <p className="mt-4 leading-8 text-[#64748B]">

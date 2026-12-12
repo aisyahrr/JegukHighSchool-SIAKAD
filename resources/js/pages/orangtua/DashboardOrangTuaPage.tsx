@@ -64,7 +64,7 @@ export default function DashboardOrangTuaPage({
   if (error || !studentInfo) {
     return (
       <section className="space-y-6">
-        <Head title="Dashboard Wali Murid | SMK Jeguk Korea" />
+      <Head title="Dashboard Wali Murid | SMA Jeguk Korea" />
         <div className="rounded-[28px] bg-[#e8ecf2] p-8 text-center shadow-[5px_5px_12px_#c8cfd8,-5px_-5px_12px_#fff]">
           <h2 className="text-sm font-extrabold text-[#0f172a]">Data Anak Belum Tersedia</h2>
           <p className="mt-1 text-xs text-[#475569]">
@@ -84,7 +84,7 @@ export default function DashboardOrangTuaPage({
 
   return (
     <section className="space-y-6">
-      <Head title="Dashboard Wali Murid | SMK Jeguk Korea" />
+        <Head title="Dashboard Wali Murid | SMA Jeguk Korea" />
       {/* HEADER: KARTU IDENTITAS SISWA BINAAN */}
       <div className="flex flex-col gap-4 rounded-[28px] bg-[#e8ecf2] p-5 shadow-[5px_5px_12px_#c8cfd8,-5px_-5px_12px_#fff] sm:flex-row sm:items-center sm:justify-between sm:p-6">
         <div className="flex items-center gap-4">
