@@ -328,6 +328,57 @@ textarea[class*="bg-[#e8ecf2]"]:disabled {
     animation: chart-bar-grow 0.6s ease-out both;
 }
 
+/* =========================================
+   DARK MODE NEUMORPHIC OVERRIDES
+========================================= */
+html.dark,
+.dark {
+    --color-background: #0f172a;
+    --color-text: #f8fafc;
+    --color-secondary-text: #94a3b8;
+    --color-border: #334155;
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+html.dark body {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+/* Dark mode background overrides for hardcoded neumorphic cards */
+.dark [class*="bg-[#e8ecf2]"] {
+    background-color: #1e293b !important;
+}
+
+/* Dark mode text color overrides */
+.dark [class*="text-[#0f172a]"] {
+    color: #f8fafc !important;
+}
+.dark [class*="text-[#475569]"],
+.dark [class*="text-[#64748b]"] {
+    color: #94a3b8 !important;
+}
+
+/* Dark mode border overrides */
+.dark [class*="border-[#d5dce6]"],
+.dark [class*="border-[#c8cfd8]"] {
+    border-color: #334155 !important;
+}
+.dark [class*="divide-[#d5dce6]"] > :not([hidden]) ~ :not([hidden]) {
+    border-color: #334155 !important;
+}
+
+/* Outer Neumorphic Shadows in Dark Mode (Soft Dark Emboss) */
+.dark [class*="shadow-"][class*="#c8cfd8"]:not([class*="shadow-[inset"]) {
+    box-shadow: 4px 4px 12px #090d16, -4px -4px 12px #2d3d54 !important;
+}
+
+/* Inset Neumorphic Shadows in Dark Mode (Soft Dark Deboss) */
+.dark [class*="shadow-[inset"][class*="#c8cfd8"] {
+    box-shadow: inset 3px 3px 6px #090d16, inset -3px -3px 6px #2d3d54 !important;
+}
+
 @media print {
     body * {
         visibility: hidden !important;
